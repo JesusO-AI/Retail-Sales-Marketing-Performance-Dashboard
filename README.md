@@ -1,4 +1,3 @@
-# Retail Sales and Marketing Dashboard 
 
 # Retail Sales Marketing Dashboard
 
